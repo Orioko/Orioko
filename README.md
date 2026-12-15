@@ -1,6 +1,4 @@
-# Maksim Zhdanov
-
-Senior frontend developer and team lead from Almaty (UTC+5). I build complex admin interfaces and the teams behind them.
+<img src="assets/header.svg" width="100%" alt="Maksim Zhdanov, senior frontend developer and team lead. Almaty, UTC+5. Remote or relocation. Open for work." />
 
 - Lead of the frontend unit at [Basis](https://basis.ru): 5 developers in a 28-person team building a virtual desktop infrastructure platform
 - 5 years of commercial frontend with React, TypeScript, Next.js and Redux
@@ -9,11 +7,16 @@ Senior frontend developer and team lead from Almaty (UTC+5). I build complex adm
 
 Most of my commercial work is under NDA, so the public repositories here are demos and personal projects.
 
-**Selected work**
+<p>
+  <a href="https://github.com/Orioko/vm-dashboard-demo"><img src="assets/card-vm-dashboard.svg" width="49%" alt="vm-dashboard-demo: real-time admin UI for 10,000 virtual machines with a WebSocket client, event batching and a virtualized table" /></a>
+  <a href="https://github.com/Orioko/cardlesson"><img src="assets/card-cardlesson.svg" width="49%" alt="cardlesson: app for learning foreign words with a React web app, an Expo mobile app and a Go server with offline-first sync" /></a>
+</p>
 
-- [vm-dashboard-demo](https://github.com/Orioko/vm-dashboard-demo): real-time admin UI for 10,000 virtual machines. WebSocket client with backoff and heartbeat, per-frame event batching, sequence-based resync, virtualized table
-- [cardlesson](https://github.com/Orioko/cardlesson): app for learning foreign words. React web app, Expo mobile app and a Go server with offline-first sync
-
-**Stack:** TypeScript · React · Next.js · Redux Toolkit · MUI · Tailwind CSS · Vite · Webpack · Jest · Vitest · Storybook · GitLab CI
+<img src="assets/stack.svg" width="100%" alt="Stack: TypeScript, React, Next.js, Redux Toolkit, MUI, Tailwind CSS, Vite, Webpack, Jest, Vitest, Storybook, GitLab CI, Node.js" />
 
 **Contact:** [Telegram @Maks_Zhdanov](https://t.me/Maks_Zhdanov) · [LinkedIn](https://www.linkedin.com/in/maksim-zhdanov-ai-frontend-engineer/) · orioko1812zhdanov@gmail.com
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Orioko/Orioko/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Orioko/Orioko/output/snake-light.svg" width="100%" alt="Snake eating the contribution graph" />
+</picture>
