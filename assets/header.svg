@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Maksim Zhdanov, senior frontend developer and team lead">
+<title>Maksim Zhdanov, senior frontend developer and team lead</title>
+<style>
+@font-face{font-family:'Arimo';src:url(data:font/woff2;base64,d09GMgABAAAAAAUIAA8AAAAACOQAAASwAAFXTAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbdBwsBmA/U1RBVEgAdBEICoZMhRcBNgIkAzQLHAAEIAWDVAcgGxIHIB6D424TWohFib5H/H0euXklHuDrrN6vqiTdwUB0FtJJZHqWONE95d/nvgPoL++BqkiErtJn0v8A4QaHv5/p3iICswFnNMBM/G9RFBwReKhRpW1nJ1SAfLoNkR5xXiWlLo3Df4iAPCAaobB8alYH/cQr99OJQGQtHUUAIpsSIRmISODH0b5xNZ0MOEAiiSgUUqgaWDXWQDMdWsSCSK6pVdYXCaq5SixE5AkrbaeDBC1lJ+E6VBLdFZwtxYWQJH3CeVKkeiav4YqmFr1mTSRUyKWTiG0mCP7JsVP93cG2ZhZk7P7341wWEcsiQDIgVUQziSAoE6GWCK1Ee9diIQJYvyuRiHAKErXEiEThPKJHEQuikAUBRIhRSyyglsQyQC3VxBLNDOfCkzd/wcJEVYoBeOB9/6bbsWXdmlVLFswWkEUQKv9XFbngORqgCioI2wGQAIhEQvaIr1NWns3mk3yTqtUKvQrZtfO4snOZ2agD0/cG8/ijrnnMPvb8IVvlYKH264gTv/HkywpnHn/amOAgS9UUFmE9uF90q5h7czCRdpDNR+6uB8krocG63orsxePh75aKfVxZCx5KAFgRMrZkVqnkf4czvngVih9+zp35+cusE79pil8xHXv/4Wr+NvvYB55zFsx9EBuPI8UKr5cr5lQwMuD1ikflS94zS6Gz7HjkXXCsIy/NLs2tDz1oPvaQvY8r6wCf1/CeJ+OD2UAoHKwWqtu3sa3nyueVfyt8UV5duNd9Za2as9n1TjO++5T/3jdvOx8FYTOuPr11eK/bzvmlim+jT0I/4ZWWq1Gt6tQBV3+rPPof9Fm1T0gVn5j196xRPlvd54rZMdntlIaNTvH04FMf567UOlH2ux43gNotbx2/OZ/iH3HGzYBWp8QukF4iPTdWPH7rN729n3ZK0hq715undZZhnWeePKVuzSfn1Q0Tktad5BuHmz/Rv3Y5tz/3qnHxht/ot7oTccwUW7zj6Iubx/a/8+m53x3DY7/84vph/W55I365m4aHPf1lJt3xx7/s6rk790Yfz7rmVxYdU4ulzxiUasfTVy+rND1yteeelRfzDrraza6uvrr1UtEtEhfpLzVp3LjXfv8FkWeiH/81Gd251qzJ1omUK0bu2rrV0SXEQebV5zpOE7paY7TcMa9uT0R22A5CSsWWvxW+ypudSKz8cKjNYV/bjqca1Rv5wYRuV7WvONf02rDqV/2qXn14FAABYe6kdZHhTfFVbX7jYC4D7/95KwnfjrmlU1L5Z1HqEqRFIPDNxtOjAKJkrTK8dyHNa1F/UnOwpF5w4+1Qgce4wxtFDSwPxNL2nMmXhkNQ0CvQGD4s6whmISnHNRHlQdY18kgVN8pj3dwvTzTwDSpFC0Aa20AvkA+9QDlu2P2ysmESZxRUmehwMLAgBT10S7CZWUqACg2HQBKKCKZBCrwpmQyaxakgLKRjpFA7RxCiKtqtdNXVWjjQeqmS6FmJgmS4LgUFBhEKGgUZxKBvebhFzdClICiYGiJCvtdQFz310t1AY/nz5856wwrdMmi0ppAMgzp6CHeIBQXnkzrMhkO9sJInKLFCnOT0pyhIEpExA5XqLokBAA==) format('woff2')}
+@font-face{font-family:'Inter';src:url(data:font/woff2;base64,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) format('woff2')}
+@font-face{font-family:'JetBrains Mono';src:url(data:font/woff2;base64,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) format('woff2')}
+.display{font-family:'Arimo',Arial, sans-serif}
+.sans{font-family:'Inter',system-ui, sans-serif}
+.mono{font-family:'JetBrains Mono',Consolas, monospace}
+@keyframes k1{from{stroke-dashoffset:400}}
+@keyframes k2{from{stroke-dashoffset:900}}
+@keyframes k3{0%{transform:scale(1);opacity:.7}100%{transform:scale(4);opacity:0}}
+@keyframes k4{from{transform:scale(0)}}
+@keyframes k5{from{opacity:0}}
+@keyframes k6{from{opacity:0}}
+@keyframes k8{from{transform:translateX(0)}to{transform:translateX(370.0px)}}
+@keyframes k9{0%,99%{opacity:1}100%{opacity:0}}
+@keyframes k10{from{transform:translateY(130px)}}
+@keyframes k12{from{transform:translateY(130px)}}
+@keyframes k14{from{opacity:0;transform:translateY(10px)}}
+@keyframes k15{50%{opacity:0}}
+@keyframes k16{from{opacity:0}}
+@keyframes k17{from,to{opacity:1}}
+@keyframes k18{from{opacity:0}to{opacity:1}}
+@keyframes k19{from{opacity:0}}
+@keyframes k20{from,to{opacity:1}}
+@keyframes k21{from{opacity:0}to{opacity:1}}
+@keyframes k22{from{opacity:0}}
+@keyframes k23{from,to{opacity:1}}
+@keyframes k24{from{opacity:0}to{opacity:1}}
+@keyframes k25{from{opacity:0}}
+@keyframes k26{50%{opacity:.2}}
+@keyframes k27{from,to{opacity:1}}
+@keyframes k28{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><clipPath id="c7"><rect x="330" y="37" width="384" height="22.5"/></clipPath><clipPath id="c11"><rect x="301" y="96" width="900" height="118"/></clipPath><clipPath id="c13"><rect x="301" y="214" width="900" height="118"/></clipPath></defs>
+<rect width="1200" height="400" fill="#151515"/>
+<line x1="300" y1="0" x2="300" y2="400" stroke="#888888" stroke-dasharray="400" style="animation:k1 1.1s cubic-bezier(.16,1,.3,1) 0.1s 1 both"/>
+<line x1="300" y1="76" x2="1200" y2="76" stroke="#888888" stroke-dasharray="900" style="animation:k2 1.2s cubic-bezier(.16,1,.3,1) 0.5s 1 both"/>
+<circle cx="300" cy="76" r="4.5" fill="none" stroke="#ffffff" style="transform-box:fill-box;transform-origin:center;animation:k3 2.4s ease-out 1.4s infinite none"/>
+<circle cx="300" cy="76" r="4.5" fill="#ffffff" style="transform-box:fill-box;transform-origin:center;animation:k4 0.5s cubic-bezier(.34,1.56,.64,1) 0.3s 1 both"/>
+<text class="mono" x="40" y="52" font-size="14" fill="#8a8a8a" letter-spacing="1" style="animation:k5 0.6s ease-out 0.2s 1 both">ORIOKO / README.MD</text>
+<text class="mono" x="1160" y="52" font-size="14" fill="#8a8a8a" text-anchor="end" letter-spacing="1" style="animation:k6 0.6s ease-out 0.9s 1 both">ALMATY · UTC+5</text>
+<text class="mono" x="330" y="52" font-size="15" fill="#f2f0ea" letter-spacing="1">SENIOR FRONTEND DEVELOPER · TEAM LEAD</text>
+<g clip-path="url(#c7)"><g style="transform:translateX(370.0px);animation:k8 1.295s steps(37,end) 0.5s 1 both"><rect x="330" y="37" width="384.0" height="22.5" fill="#151515"/><rect x="330" y="40" width="8.0" height="15" fill="#f2f0ea" opacity="0" style="animation:k9 1.895s linear 0.5s 1 both"/></g></g>
+<g clip-path="url(#c11)"><text class="display" x="324" y="205" font-size="132" fill="#f2f0ea" letter-spacing="-3" style="animation:k10 1.1s cubic-bezier(.16,1,.3,1) 0.7s 1 both">MAKSIM</text></g>
+<g clip-path="url(#c13)"><text class="display" x="1164" y="322" font-size="132" fill="#f2f0ea" text-anchor="end" letter-spacing="-3" style="animation:k12 1.1s cubic-bezier(.16,1,.3,1) 0.85s 1 both">ZHDANOV</text></g>
+<text class="sans" x="330" y="372" font-size="21" fill="#f2f0ea" letter-spacing="-0.3" style="animation:k14 0.8s ease-out 1.4s 1 both">Complex admin interfaces and the teams behind them</text>
+<rect x="857.3" y="355" width="10" height="21" fill="#f2f0ea" style="animation:k15 1.1s steps(1,end) 2.2s infinite none"/>
+<text class="mono" x="40" y="214" font-size="13" fill="#8a8a8a" letter-spacing="0.5" style="animation:k16 0.4s ease-out 1s 1 both">LOCATION</text>
+<text class="mono" x="40" y="234" font-size="14" fill="#8a8a8a" letter-spacing="0.5" opacity="0" style="animation:k17 0.05s linear 1.1s 1 none">UJZDE8, GX</text>
+<text class="mono" x="40" y="234" font-size="14" fill="#8a8a8a" letter-spacing="0.5" opacity="0" style="animation:k17 0.05s linear 1.15s 1 none">A%D6NC, F1</text>
+<text class="mono" x="40" y="234" font-size="14" fill="#8a8a8a" letter-spacing="0.5" opacity="0" style="animation:k17 0.05s linear 1.2s 1 none">AL0EPF, 91</text>
+<text class="mono" x="40" y="234" font-size="14" fill="#8a8a8a" letter-spacing="0.5" opacity="0" style="animation:k17 0.05s linear 1.25s 1 none">ALMD#H, O%</text>
+<text class="mono" x="40" y="234" font-size="14" fill="#8a8a8a" letter-spacing="0.5" opacity="0" style="animation:k17 0.05s linear 1.3s 1 none">ALMAD#, %Z</text>
+<text class="mono" x="40" y="234" font-size="14" fill="#8a8a8a" letter-spacing="0.5" opacity="0" style="animation:k17 0.05s linear 1.35s 1 none">ALMATD, OC</text>
+<text class="mono" x="40" y="234" font-size="14" fill="#8a8a8a" letter-spacing="0.5" opacity="0" style="animation:k17 0.05s linear 1.4s 1 none">ALMATY, 9I</text>
+<text class="mono" x="40" y="234" font-size="14" fill="#8a8a8a" letter-spacing="0.5" opacity="0" style="animation:k17 0.05s linear 1.45s 1 none">ALMATY, S0</text>
+<text class="mono" x="40" y="234" font-size="14" fill="#8a8a8a" letter-spacing="0.5" opacity="0" style="animation:k17 0.05s linear 1.5s 1 none">ALMATY, J8</text>
+<text class="mono" x="40" y="234" font-size="14" fill="#8a8a8a" letter-spacing="0.5" opacity="0" style="animation:k17 0.05s linear 1.55s 1 none">ALMATY, KH</text>
+<text class="mono" x="40" y="234" font-size="14" fill="#f2f0ea" letter-spacing="0.5" style="animation:k18 0.01s linear 1.6s 1 both">ALMATY, KZ</text>
+<text class="mono" x="40" y="260" font-size="13" fill="#8a8a8a" letter-spacing="0.5" style="animation:k19 0.4s ease-out 1.12s 1 both">EXPERIENCE</text>
+<text class="mono" x="40" y="280" font-size="14" fill="#8a8a8a" letter-spacing="0.5" opacity="0" style="animation:k20 0.05s linear 1.22s 1 none"># T9LG%</text>
+<text class="mono" x="40" y="280" font-size="14" fill="#8a8a8a" letter-spacing="0.5" opacity="0" style="animation:k20 0.05s linear 1.27s 1 none"># MXG9E</text>
+<text class="mono" x="40" y="280" font-size="14" fill="#8a8a8a" letter-spacing="0.5" opacity="0" style="animation:k20 0.05s linear 1.32s 1 none">5 #DN58</text>
+<text class="mono" x="40" y="280" font-size="14" fill="#8a8a8a" letter-spacing="0.5" opacity="0" style="animation:k20 0.05s linear 1.37s 1 none">5 1U3%3</text>
+<text class="mono" x="40" y="280" font-size="14" fill="#8a8a8a" letter-spacing="0.5" opacity="0" style="animation:k20 0.05s linear 1.42s 1 none">5 XTPLP</text>
+<text class="mono" x="40" y="280" font-size="14" fill="#8a8a8a" letter-spacing="0.5" opacity="0" style="animation:k20 0.05s linear 1.47s 1 none">5 YF#T7</text>
+<text class="mono" x="40" y="280" font-size="14" fill="#8a8a8a" letter-spacing="0.5" opacity="0" style="animation:k20 0.05s linear 1.52s 1 none">5 YE5V2</text>
+<text class="mono" x="40" y="280" font-size="14" fill="#8a8a8a" letter-spacing="0.5" opacity="0" style="animation:k20 0.05s linear 1.57s 1 none">5 YES/E</text>
+<text class="mono" x="40" y="280" font-size="14" fill="#8a8a8a" letter-spacing="0.5" opacity="0" style="animation:k20 0.05s linear 1.62s 1 none">5 YEAH6</text>
+<text class="mono" x="40" y="280" font-size="14" fill="#8a8a8a" letter-spacing="0.5" opacity="0" style="animation:k20 0.05s linear 1.67s 1 none">5 YEAR0</text>
+<text class="mono" x="40" y="280" font-size="14" fill="#f2f0ea" letter-spacing="0.5" style="animation:k21 0.01s linear 1.72s 1 both">5 YEARS</text>
+<text class="mono" x="40" y="306" font-size="13" fill="#8a8a8a" letter-spacing="0.5" style="animation:k22 0.4s ease-out 1.24s 1 both">WORK</text>
+<text class="mono" x="40" y="326" font-size="14" fill="#8a8a8a" letter-spacing="0.5" opacity="0" style="animation:k23 0.05s linear 1.34s 1 none">KVJ50C / E9#UVW/5%3</text>
+<text class="mono" x="40" y="326" font-size="14" fill="#8a8a8a" letter-spacing="0.5" opacity="0" style="animation:k23 0.05s linear 1.39s 1 none">REFR4E / DT#2SYWB3W</text>
+<text class="mono" x="40" y="326" font-size="14" fill="#8a8a8a" letter-spacing="0.5" opacity="0" style="animation:k23 0.05s linear 1.44s 1 none">REMKH5 / DNSIPZZ5FK</text>
+<text class="mono" x="40" y="326" font-size="14" fill="#8a8a8a" letter-spacing="0.5" opacity="0" style="animation:k23 0.05s linear 1.49s 1 none">REMOT2 / Z9RI19R0WY</text>
+<text class="mono" x="40" y="326" font-size="14" fill="#8a8a8a" letter-spacing="0.5" opacity="0" style="animation:k23 0.05s linear 1.54s 1 none">REMOTE / OJFLJOOA5%</text>
+<text class="mono" x="40" y="326" font-size="14" fill="#8a8a8a" letter-spacing="0.5" opacity="0" style="animation:k23 0.05s linear 1.59s 1 none">REMOTE / LQSAJ08X#U</text>
+<text class="mono" x="40" y="326" font-size="14" fill="#8a8a8a" letter-spacing="0.5" opacity="0" style="animation:k23 0.05s linear 1.64s 1 none">REMOTE / REI6D39ZZZ</text>
+<text class="mono" x="40" y="326" font-size="14" fill="#8a8a8a" letter-spacing="0.5" opacity="0" style="animation:k23 0.05s linear 1.69s 1 none">REMOTE / RELOZG4ZDM</text>
+<text class="mono" x="40" y="326" font-size="14" fill="#8a8a8a" letter-spacing="0.5" opacity="0" style="animation:k23 0.05s linear 1.74s 1 none">REMOTE / RELOCAEN2K</text>
+<text class="mono" x="40" y="326" font-size="14" fill="#8a8a8a" letter-spacing="0.5" opacity="0" style="animation:k23 0.05s linear 1.79s 1 none">REMOTE / RELOCATIHV</text>
+<text class="mono" x="40" y="326" font-size="14" fill="#f2f0ea" letter-spacing="0.5" style="animation:k24 0.01s linear 1.84s 1 both">REMOTE / RELOCATION</text>
+<text class="mono" x="40" y="352" font-size="13" fill="#8a8a8a" letter-spacing="0.5" style="animation:k25 0.4s ease-out 1.36s 1 both">STATUS</text>
+<rect x="40" y="363" width="7" height="7" fill="#ffffff" style="animation:k26 2.2s steps(2,start) 0s infinite none"/>
+<text class="mono" x="55" y="372" font-size="14" fill="#8a8a8a" letter-spacing="0.5" opacity="0" style="animation:k27 0.05s linear 1.46s 1 none">/DGA #J8 GXBE</text>
+<text class="mono" x="55" y="372" font-size="14" fill="#8a8a8a" letter-spacing="0.5" opacity="0" style="animation:k27 0.05s linear 1.51s 1 none">ONYJ QW/ X4HH</text>
+<text class="mono" x="55" y="372" font-size="14" fill="#8a8a8a" letter-spacing="0.5" opacity="0" style="animation:k27 0.05s linear 1.56s 1 none">OP53 44T FJGV</text>
+<text class="mono" x="55" y="372" font-size="14" fill="#8a8a8a" letter-spacing="0.5" opacity="0" style="animation:k27 0.05s linear 1.61s 1 none">OPEQ 4K7 BN7X</text>
+<text class="mono" x="55" y="372" font-size="14" fill="#8a8a8a" letter-spacing="0.5" opacity="0" style="animation:k27 0.05s linear 1.66s 1 none">OPEN J8B 7TFQ</text>
+<text class="mono" x="55" y="372" font-size="14" fill="#8a8a8a" letter-spacing="0.5" opacity="0" style="animation:k27 0.05s linear 1.71s 1 none">OPEN F7X KWO8</text>
+<text class="mono" x="55" y="372" font-size="14" fill="#8a8a8a" letter-spacing="0.5" opacity="0" style="animation:k27 0.05s linear 1.76s 1 none">OPEN FO8 6VOM</text>
+<text class="mono" x="55" y="372" font-size="14" fill="#8a8a8a" letter-spacing="0.5" opacity="0" style="animation:k27 0.05s linear 1.81s 1 none">OPEN FOR PZOM</text>
+<text class="mono" x="55" y="372" font-size="14" fill="#8a8a8a" letter-spacing="0.5" opacity="0" style="animation:k27 0.05s linear 1.86s 1 none">OPEN FOR W75W</text>
+<text class="mono" x="55" y="372" font-size="14" fill="#8a8a8a" letter-spacing="0.5" opacity="0" style="animation:k27 0.05s linear 1.91s 1 none">OPEN FOR WOBB</text>
+<text class="mono" x="55" y="372" font-size="14" fill="#f2f0ea" letter-spacing="0.5" style="animation:k28 0.01s linear 1.96s 1 both">OPEN FOR WORK</text>
+</svg>
