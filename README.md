@@ -14,7 +14,7 @@ Most of my commercial work is under NDA, so the public repositories here are dem
 
 <img src="assets/stack.svg" width="100%" alt="Stack: TypeScript, React, Next.js, Redux Toolkit, MUI, Tailwind CSS, Vite, Webpack, Jest, Vitest, Storybook, GitLab CI, Node.js" />
 
-**Contact:** [Telegram @Maks_Zhdanov](https://t.me/Maks_Zhdanov) · [LinkedIn](https://www.linkedin.com/in/maksim-zhdanov-ai-frontend-engineer/) · orioko1812zhdanov@gmail.com
+**Contact:** [Telegram @Maks_Zhdanov](https://t.me/Maks_Zhdanov) · [LinkedIn](https://www.linkedin.com/in/maksim-zhdanov-frontend/) · orioko1812zhdanov@gmail.com
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Orioko/Orioko/output/snake-dark.svg" />
