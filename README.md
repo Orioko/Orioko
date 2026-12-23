@@ -7,6 +7,8 @@
 
 Most of my commercial work is under NDA, so the public repositories here are demos and personal projects.
 
+<a href="https://github.com/Orioko/wipecheck"><img src="assets/card-wipecheck.svg" width="100%" alt="Wipecheck: Windows program in Rust, Tauri and React that finds what exists only on this PC and copies it to another drive" /></a>
+
 <p>
   <a href="https://github.com/Orioko/vm-dashboard-demo"><img src="assets/card-vm-dashboard.svg" width="49%" alt="vm-dashboard-demo: real-time admin UI for 10,000 virtual machines with a WebSocket client, event batching and a virtualized table" /></a>
   <a href="https://github.com/Orioko/cardlesson"><img src="assets/card-cardlesson.svg" width="49%" alt="cardlesson: app for learning foreign words with a React web app, an Expo mobile app and a Go server with offline-first sync" /></a>
